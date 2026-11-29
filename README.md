@@ -60,5 +60,3 @@ Se viene chiesto di cambiare criterio di esecuzione o vengono bloccati gli scrip
 - Le operazioni delicate chiedono conferma e l'interfaccia mostra un registro.
 - **ANNULLA TUTTO** prova a ripristinare le impostazioni salvate e a reinstallare alcune app rimosse; non recupera file cancellati e non disinstalla i programmi aggiunti.
 - La creazione di un punto di ripristino dipende dalle impostazioni e dalle funzionalità disponibili in Windows.
-
-Realizzato con l'aiuto dell'intelligenza artificiale (Claude).
